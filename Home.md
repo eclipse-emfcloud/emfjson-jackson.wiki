@@ -9,7 +9,9 @@ The emf-json jackson module is meant to be used by EMF application developers wh
 The emf-json jackson module can be used in standalone Java applications as well as in OSGI based Java application, such as Eclipse plugins.
 
 ## Download
+This is currently in progress.
 
+<!--
 It can be downloaded from the maven central repository by build tools such as Maven or Gradle. It can also be downloaded from a p2 update site
 
 ### Maven
@@ -53,4 +55,4 @@ To use emf-json jackson with Maven/Tycho, add the following to your project pom 
 The jar file can be found in the maven central repository, [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22emfjson-jackson%22).
 
 > Note that if you choose to download this jar directly you will also need to download the EMF and Jackson jars.
-
+-->
