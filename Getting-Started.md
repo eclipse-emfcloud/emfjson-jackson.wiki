@@ -1,5 +1,3 @@
-# Getting started
-
 ## EMF API
 
 We will now see how to setup and use this library to serialize EMF models into JSON. The emf-json jackson module can be used in different ways, through the standard EMF API or through the Jackson API. We will start with the most common way for EMF developers, that is by using it with the EMF Resource API. This section assumes that you are already familiar with the Eclipse Modeling Framework, if not you can first go through these: [Tutorial 1](http://www.vogella.de/articles/EclipseEMF/article.html)  [Tutorial 2](http://eclipsesource.com/blogs/tutorials/emf-tutorial/).
