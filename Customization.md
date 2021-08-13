@@ -1,5 +1,3 @@
-# Customization
-
 The emfjson-jackson module allows several customizations to the JSON format it can handle. It is possible to customization the reserved fields names for types, ids and references. It is also possible to customize how the module will resolve an EClass or a reference from a JSON content.
 
 ## Type field
