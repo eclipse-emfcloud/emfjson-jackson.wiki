@@ -1,5 +1,3 @@
-# Annotations
-
 Model elements can be annotated with various annotations similar to the one found in the Jackson library. These
 annotations will be use by the mapper to modify the output of the serializer.
 
